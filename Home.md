@@ -1,0 +1,2 @@
+Welcome to the strongswan wiki!
+![](https://www.google.com/imgres?q=strongswan%20image&imgurl=https%3A%2F%2Fwww.strongswan.org%2Fimages%2Fstrongswan_square_large.png&imgrefurl=https%3A%2F%2Fwww.strongswan.org%2F&docid=Badr5UqjwoLnYM&tbnid=hEpWLLW_rMXKHM&vet=12ahUKEwie0uLbn_KMAxUkUGwGHb14C7kQM3oECBwQAA..i&w=800&h=800&hcb=2&ved=2ahUKEwie0uLbn_KMAxUkUGwGHb14C7kQM3oECBwQAA)
